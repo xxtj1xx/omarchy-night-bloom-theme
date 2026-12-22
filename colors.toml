@@ -1,0 +1,33 @@
+mode = "dark"
+
+# Night Bloom: flowers opening in total darkness. Orchid pink-violet accent,
+# amaryllis red, moonflower blue, stem greens, pollen gold. True black for OLED.
+accent = "#d99af2"
+selection = "#2a1533"
+muted = "#6d6175"
+
+background = "#000000"
+dark_background = "#000000"
+darker_background = "#000000"
+lighter_background = "#0e0812"
+
+foreground = "#e6dce8"
+dark_foreground = "#9c90a2"
+light_foreground = "#f0e8f2"
+bright_foreground = "#fdf8ff"
+
+red = "#f2402f"
+yellow = "#f2bd3d"
+orange = "#f98a5c"
+green = "#7fbf4d"
+cyan = "#5fd0e0"
+blue = "#4aaef5"
+magenta = "#d58af0"
+brown = "#a3745a"
+
+bright_red = "#ff7263"
+bright_yellow = "#ffd873"
+bright_green = "#a6dd78"
+bright_cyan = "#94e6f0"
+bright_blue = "#86ccff"
+bright_magenta = "#ebb5ff"
